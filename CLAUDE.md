@@ -77,7 +77,7 @@ Personal Requests must be on for the HomePod, and the HomePod must recognise the
 Siri must use the same language on the iPhone and the HomePod, and Siri on HomePod does not support every language. Check this early.
 
 ### 11. Siri may answer by itself
-Siri may answer by itself instead of running a Shortcut called "Ask Claude". Rename it to something Siri won't interpret, such as "Living Room Claude".
+Siri may answer by itself instead of running a Shortcut called "Quick Question". Rename it to something Siri won't interpret, such as "Living Room Question".
 
 ### 12. You cannot create a Shortcut from here
 Read out one action at a time and wait. Action names can vary with the iOS version.
@@ -108,7 +108,7 @@ curl http://127.0.0.1:8787/health   # is the server running?
 
 ## How to talk to it
 
-"Hey Siri, Ask Claude", then the question.
+"Hey Siri, Quick Question", then the question. The phrase is the Shortcut's name. Let the person choose their own if they like; it does not need to mention Claude.
 
 ## A limit you cannot get around
 

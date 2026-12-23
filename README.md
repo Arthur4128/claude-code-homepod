@@ -85,7 +85,7 @@ Claude Code [does not work with the free Claude plan](https://code.claude.com/do
 6. **Create the Shortcut.** Siri on HomePod can [start Shortcuts from your iPhone](https://support.apple.com/guide/shortcuts/run-shortcuts-with-siri-apd07c25bb38/ios), so no app is needed. Follow [SHORTCUT.md](SHORTCUT.md): first a two-minute test that needs no server, then the real Shortcut, action by action.
 
 7. **Try it** 🎉 Say:
-   > **"Hey Siri, Ask Claude"** → wait for the question → ask anything.
+   > **"Hey Siri, Quick Question"** → wait for the question → ask anything.
 
 > 🔒 **Never open port 8787 to the internet**, and never share your home token.
 
@@ -93,9 +93,11 @@ Claude Code [does not work with the free Claude plan](https://code.claude.com/do
 
 ## 🗣️ Everyday use
 
-- **"Hey Siri, Ask Claude"**, then ask your question. You can ask follow-ups.
+- **"Hey Siri, Quick Question"**, then ask your question. You can ask follow-ups.
 - **"Continue"** if it says it is still working on the answer.
 - **"Goodbye"** or **"that's all"** to finish.
+
+You never have to say "Claude". Siri is only the voice, and Claude Code does the thinking. The phrase is just the Shortcut's name, so you can rename it to anything you like.
 
 > You always need to say the Shortcut's name first. Siri does not pass ordinary questions to Claude Code. That is a limit of Siri itself.
 
