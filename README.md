@@ -12,9 +12,17 @@ You ──► HomePod (Siri) ──► Shortcut on your iPhone ──► your co
 
 ## ✨ What makes it different
 
+### Siri is the ears and the mouth. Claude Code is the brain.
+
+| | Who | What it does |
+|---|---|---|
+| 👂 **Ears** | Siri on your HomePod | Hears what you say |
+| 🧠 **Brain** | **Claude Code** on your computer | Understands, thinks, searches and gets things done |
+| 👄 **Mouth** | Siri on your HomePod | Speaks the answer |
+
 Siri does what it knows. **Claude Code does what Siri can't.**
 
-You talk to your HomePod and hear Siri's voice, but Claude Code does the thinking. Start your Shortcut and ask for something Siri cannot do:
+Start your Shortcut and ask for something Siri cannot do:
 
 > **You:** "Check how much space is left on my computer."
 > **Claude Code:** runs the check on your computer.
