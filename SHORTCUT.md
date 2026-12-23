@@ -17,9 +17,9 @@ In the Shortcuts app, create a Shortcut named **Echo Test**:
 
 Tell the HomePod: "Hey Siri, Echo Test." It should ask, listen and repeat your words aloud. Please [report what happened](https://github.com/Arthur4128/claude-code-homepod/issues), including the HomePod model and software version.
 
-## 2. The Ask Claude Shortcut
+## 2. The real Shortcut
 
-Create a Shortcut named **Ask Claude**. Action names can differ slightly between iOS versions: **Show Result**, for example, may be called **Show Content**.
+**Choose your phrase first.** The Shortcut's name is what you say after "Hey Siri". It can be anything short that Siri doesn't already understand, and it does not need to mention Claude. Create a Shortcut with that name. Action names can differ slightly between iOS versions: **Show Result**, for example, may be called **Show Content**.
 
 | # | Action | Settings |
 |---|---|---|
@@ -50,7 +50,7 @@ Run it once on the iPhone and allow it to connect to your computer and local net
 
 | What happens | Try this |
 |---|---|
-| Siri answers by itself instead of running the Shortcut | Rename it to something Siri won't interpret, such as "Living Room Claude" |
+| Siri answers by itself instead of running the Shortcut | Choose another phrase, one that doesn't sound like a normal request |
 | Siri only says "Done" | Replace **Show Result** with **Speak Text** |
 | "This device is not allowed to use the server" | The header must be `Bearer`, a space, then the exact token |
 | It cannot connect | The computer must be on, with the server running, on the same Wi-Fi as the iPhone |
